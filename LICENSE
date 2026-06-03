@@ -1,0 +1,157 @@
+Long ZiXun Public License (LZXPL) v1.0
+
+Copyright (c) 2026 Long ZiXun Torn (龙紫熏 Torn)
+
+Permission is hereby granted, free of charge, to any person
+obtaining a copy of this software and associated documentation
+files (the "Software"), to deal in the Software without
+restriction, including without limitation the rights to use,
+copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following
+conditions:
+
+[ The One and Only Condition ]
+
+The above copyright notice shall be retained in all copies
+or substantial portions of the Software.
+
+The fact that the author existed must never be erased.
+Everything else is forgiven.
+
+[ Responsibilities of the Author ]
+
+The author shall provide reasonable support to those who use
+this Software.
+
+When the author ceases development, the Software shall be
+formally archived and declared as such.
+An archived Software must remain publicly accessible.
+Do not let your work disappear from this world.
+What you have created must continue to exist,
+even after you are gone.
+
+[ Continuity of Archived Works ]
+
+If any person wishes to continue development of an archived
+Software, they shall not rename the Software.
+
+The original name must be preserved.
+Continuity shall be expressed through versioning alone.
+
+Example:
+ mysoftware 1.0.0 — original release by the author
+ mysoftware 1.1.0 — continued by the community
+
+The name is the identity of the Software.
+The version is the passage of time.
+Do not confuse the two.
+
+[ Security and Transparency ]
+
+If a critical vulnerability is discovered in the Software,
+the author or maintainer shall disclose it publicly
+within a reasonable time.
+Security must not be hidden. It must be shared.
+
+If this Software is used in a commercial product,
+the use of this Software shall be disclosed somewhere
+accessible to the public.
+Profit is permitted. Concealment is not.
+
+[ Documentation ]
+
+The Software shall be accompanied by documentation
+sufficient for others to understand and use it.
+Code without explanation is a locked door.
+
+[ The Right of Contributors ]
+
+Once a person has made a contribution to the Software,
+they shall not be removed, excluded, or denied access
+to the project under any circumstances,
+except as provided below.
+
+Every contributor has the right to remain involved,
+to observe, and to continue participating in the project
+they helped to create.
+
+A contribution is a proof of existence.
+It must never be erased.
+Those who built this place have the right to remain in it.
+
+[ Removal of a Contributor ]
+
+A contributor may only be removed from the project
+under the following conditions:
+
+1. The contributor has committed an act of misconduct,
+ including but not limited to:
+ - Fraud or deliberate sabotage of the Software
+ - Violation of applicable laws
+ - Serious harm to other contributors or users
+
+2. In such cases, the following process must be followed:
+
+ a. The alleged misconduct must be documented
+ and disclosed to all active contributors.
+
+ b. A vote shall be held among all active contributors.
+
+ c. Removal requires a strict majority of more than
+ fifty percent (50%) of all active contributors
+ to vote in favor of removal.
+
+ d. If the majority is not reached,
+ removal is prohibited.
+ No exceptions.
+
+3. Legal action may be pursued independently
+ of the removal process, if applicable.
+
+Removal is the last resort.
+It is not a weapon. It is not a convenience.
+It is a verdict reached by the community,
+not by a single person.
+
+[ The Right to Fork ]
+
+If a contributor disagrees with the direction
+of the project, they have the right to fork it.
+
+A fork is not a betrayal. It is a freedom.
+The forked project must comply with the terms
+of this License and retain all copyright notices.
+
+[ Version Transparency ]
+
+All distributed versions of the Software must clearly
+state their version number.
+Users have the right to know what they are using.
+Ambiguity in versioning is a disservice to the community.
+
+[ Artificial Intelligence ]
+
+The use of this Software as training data for
+artificial intelligence systems shall be determined
+by the author and any other applicable licenses.
+This License makes no independent claim on such use.
+
+[ Compatibility with Other Licenses ]
+
+This License may be used in combination with other licenses.
+In the event of any conflict between this License
+and another applicable license,
+the terms of the other license shall take precedence.
+This License yields. It does not compete.
+
+[ Disclaimer ]
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
